@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TB Master Video AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Lato:wght@400;700&family=Cinzel:wght@700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Lato', sans-serif;
+      }
+      .font-cinzel {
+        font-family: 'Cinzel', serif;
+      }
+      .font-anton {
+        font-family: 'Anton', sans-serif;
+      }
+
+      :root {
+        /* Nha To Luxury Theme */
+        --background-primary: #1C1C1C;      /* Dark charcoal */
+        --background-secondary: #2D2D2D;    /* Lighter charcoal for panels */
+        --background-tertiary: #3C3C3C;     /* Inputs and nested elements */
+        --background-interactive: #4A4A4A;  /* Buttons */
+        --background-interactive-hover: #5A5A5A; /* Button hover */
+        
+        --text-primary: #E0E0E0;           /* Off-white */
+        --text-secondary: #B0B0B0;         /* Lighter grey */
+        --text-on-accent: #1C1C1C;         /* Dark text for on-gold buttons */
+        
+        --border-primary: #C0A062;          /* Gold (was #4A4A4A) */
+        
+        /* Gold Accent Colors */
+        --text-accent: #C0A062;            /* Gold */
+        --border-accent: #C0A062;           /* Gold */
+        --accent-primary: #C0A062;          /* Gold */
+        --accent-primary-hover: #D4B476;     /* Lighter gold for hover */
+        --cta-gradient-from: #C0A062;       /* Gold */
+        --cta-gradient-to: #A98C52;         /* Darker gold */
+        --cta-gradient-from-hover: #D4B476;   /* Lighter gold */
+        --cta-gradient-to-hover: #C0A062;     /* Gold */
+        
+        --danger-text: #fca5a5; /* red-300 */
+        --danger-background: #991b1b; /* red-900 */
+
+        --shadow-color: rgba(0, 0, 0, 0.5); /* Deeper shadow for luxury feel */
+      }
+    </style>
+    <script>
+      // Apply theme from localStorage before page load to prevent flashing
+      (function() {
+        // The app now uses a single, dark luxury theme. This script can be removed or kept for future theming.
+        // For now, it doesn't do much as there's no separate 'dark' or 'light' theme CSS.
+        const theme = localStorage.getItem('theme') || 'dark';
+        document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.20.0",
+    "firebase/app": "https://www.gstatic.com/firebasejs/10.13.0/firebase-app.js",
+    "firebase/firestore": "https://www.gstatic.com/firebasejs/10.13.0/firebase-firestore.js",
+    "@fingerprintjs/fingerprintjs": "https://esm.sh/@fingerprintjs/fingerprintjs@4.2.1",
+    "firebase/": "https://aistudiocdn.com/firebase@^12.6.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
